@@ -1,0 +1,132 @@
+[
+  {
+    "note_id": "demo-12",
+    "created": "2026-07-09T09:05:00-04:00",
+    "category": "work",
+    "title": "Proposal: health-plan analytics engagement",
+    "tags": ["consulting", "proposal", "analytics"],
+    "actions": ["Outline scope and deliverables", "Ballpark the timeline"],
+    "cleaned": "Draft a proposal for a health-plan analytics engagement covering utilization trends, risk-adjustment, and a pricing sanity-check dashboard.",
+    "status": "active"
+  },
+  {
+    "note_id": "demo-06",
+    "created": "2026-07-08T08:15:00-04:00",
+    "category": "idea",
+    "title": "Monthly 'AI for actuaries' newsletter",
+    "tags": ["writing", "ai", "community"],
+    "actions": [],
+    "cleaned": "Start a short monthly newsletter that translates practical AI and data-science ideas for actuaries who don't code every day.",
+    "status": "active"
+  },
+  {
+    "note_id": "demo-02",
+    "created": "2026-07-07T09:30:00-04:00",
+    "category": "idea",
+    "title": "Public dashboard for the notes pipeline",
+    "tags": ["portfolio", "dashboard", "showcase"],
+    "actions": [],
+    "cleaned": "Put a read-only dashboard online for this voice-notes system so I can show the end-to-end pipeline as a portfolio piece.",
+    "status": "active"
+  },
+  {
+    "note_id": "demo-03",
+    "created": "2026-07-06T16:45:00-04:00",
+    "category": "task",
+    "title": "Add SHAP explainers to pricing demo",
+    "tags": ["ml", "shap", "pricing"],
+    "actions": ["Generate the SHAP summary plot", "Write a short interpretation"],
+    "cleaned": "Add SHAP explainers to the health-cost pricing model demo so the smoker-by-BMI interaction is visual, not just described.",
+    "status": "active"
+  },
+  {
+    "note_id": "demo-07",
+    "created": "2026-07-05T18:05:00-04:00",
+    "category": "shopping",
+    "title": "USB audio interface for recording",
+    "tags": ["music", "gear"],
+    "actions": ["Compare Focusrite vs. Audient entry models"],
+    "cleaned": "Pick up a USB audio interface so I can record guitar covers cleanly instead of relying on the laptop mic.",
+    "status": "active"
+  },
+  {
+    "note_id": "demo-10",
+    "created": "2026-07-04T21:40:00-04:00",
+    "category": "jokes",
+    "title": "Actuary joke for the newsletter",
+    "tags": ["humor"],
+    "actions": [],
+    "cleaned": "A GLM and a gradient boosting model walk into a bar. The GLM explains exactly why it's there; nobody's quite sure how the other one knew.",
+    "status": "active"
+  },
+  {
+    "note_id": "demo-08",
+    "created": "2026-07-03T10:00:00-04:00",
+    "category": "reminder",
+    "title": "Renew SOA membership",
+    "tags": ["admin", "deadline"],
+    "actions": ["Renew before the year-end deadline"],
+    "cleaned": "Renew my Society of Actuaries membership before the year-end deadline.",
+    "status": "active"
+  },
+  {
+    "note_id": "demo-09",
+    "created": "2026-06-30T15:30:00-04:00",
+    "category": "task",
+    "title": "Modularize the trading-agents pipeline",
+    "tags": ["refactor", "agents"],
+    "actions": [],
+    "cleaned": "Refactor the stock-research agent into clean, independently testable steps: news scan, ranking, and summary. A nice-to-have once the core is solid.",
+    "status": "back-burner"
+  },
+  {
+    "note_id": "demo-05",
+    "created": "2026-06-28T13:20:00-04:00",
+    "category": "task",
+    "title": "Publish SARIMA forecasting write-up",
+    "tags": ["forecasting", "writing"],
+    "actions": ["Export the notebook", "Push to the site"],
+    "cleaned": "Finish and publish the SARIMA airline-demand forecasting write-up with the interactive Plotly charts.",
+    "status": "done"
+  },
+  {
+    "note_id": "demo-04",
+    "created": "2026-06-25T11:00:00-04:00",
+    "category": "work",
+    "title": "RAG assistant for actuarial memos",
+    "tags": ["llm", "rag", "research"],
+    "actions": [],
+    "cleaned": "Prototype a retrieval-augmented assistant that drafts actuarial memos from prior filings and rate templates. Interesting, but not this quarter.",
+    "status": "back-burner"
+  },
+  {
+    "note_id": "demo-11",
+    "created": "2026-06-22T12:00:00-04:00",
+    "category": "idea",
+    "title": "Native mobile app for capture",
+    "tags": ["mobile", "scope"],
+    "actions": [],
+    "cleaned": "Considered building a native mobile app just to capture notes. Gave up on it — Telegram already handles voice capture everywhere, so a separate app is redundant.",
+    "status": "abandoned"
+  },
+  {
+    "note_id": "demo-01",
+    "created": "2026-06-20T14:10:00-04:00",
+    "category": "work",
+    "title": "Automate the monthly reserve roll-forward",
+    "tags": ["actuarial", "automation", "python"],
+    "actions": ["Wire up the data pull", "Validate against last quarter's manual numbers"],
+    "cleaned": "Automate the monthly Medicare reserve roll-forward so it runs from a single script instead of the manual spreadsheet chain. Should cut the close from two days to an afternoon.",
+    "status": "done"
+  },
+  {
+    "note_id": "demo-13",
+    "created": "2026-06-18T17:25:00-04:00",
+    "category": "task",
+    "title": "Stand up the BigQuery streaming sink",
+    "tags": ["bigquery", "data-eng"],
+    "actions": ["Create the dataset and table", "Confirm rows are queryable"],
+    "cleaned": "Set up the BigQuery streaming sink so every captured note mirrors into a queryable table automatically.",
+    "status": "done"
+  }
+]

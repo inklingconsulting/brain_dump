@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ed's Brain-Dumping Bot</title>
+  <meta name="description" content="A live feed of voice notes — captured by Telegram, transcribed with Whisper, filed by Claude, and streamed from BigQuery." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="notes.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="nav__inner">
+      <a class="nav__logo" href="notes.html">
+        <span class="nav__logo-name">Brain Dump</span>
+        <span class="nav__logo-tag">Voice Notes</span>
+      </a>
+    </div>
+  </nav>
+
+  <!-- HEADER -->
+  <header class="feed-hero">
+    <div class="container">
+      <p class="feed-hero__eyebrow">Brain Dump</p>
+      <h1>Ed's awesome brain-dumping bot</h1>
+      <p class="feed-hero__sub">
+        Not gonna lie — this is my favorite app right now, and I actually use it every
+        single day. The whole thing is one button and my voice: I open Telegram, hold the
+        record button, ramble about whatever's on my mind, and hit send. By the time I set
+        my phone down it's been transcribed, tidied up by AI, and filed into the right
+        category — right here. There's simple-but-genuinely-useful organization baked in
+        too: I can sweep any note into Done, Back burner, or Gave up with a single tap.
+        And the whole thing lives on my phone.
+      </p>
+      <div class="feed-hero__meta">
+        <span class="live-pill" id="live-pill">
+          <span class="live-pill__dot"></span><span id="live-text">Live</span>
+        </span>
+        <span class="dot-sep">·</span>
+        <span id="updated">Loading…</span>
+        <span class="edit-badge">✎ move mode</span>
+      </div>
+
+      <div class="stats-strip">
+        <div class="stat-mini"><div class="stat-mini__num" id="stat-total">—</div><div class="stat-mini__label">Total notes</div></div>
+        <div class="stat-mini"><div class="stat-mini__num" id="stat-cats">—</div><div class="stat-mini__label">Categories</div></div>
+        <div class="stat-mini"><div class="stat-mini__num" id="stat-week">—</div><div class="stat-mini__label">This week</div></div>
+        <div class="stat-mini"><div class="stat-mini__num" id="stat-todos">—</div><div class="stat-mini__label">Open to-dos</div></div>
+      </div>
+    </div>
+  </header>
+
+  <!-- CONTROLS -->
+  <div class="feed-controls">
+    <div class="container feed-controls__inner">
+      <div class="search-box">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+        <input type="search" id="search" placeholder="Search notes, tags, to-dos…" autocomplete="off" />
+      </div>
+      <div class="status-seg" id="status-seg"></div>
+      <div class="chips" id="chips"></div>
+    </div>
+  </div>
+
+  <!-- FEED -->
+  <section class="feed">
+    <div class="container">
+      <div class="feed__grid" id="feed-grid">
+        <div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div>
+        <div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <span>Brain Dump · personal notes</span>
+        <span>Telegram → Whisper → Claude → BigQuery</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="notes.js"></script>
+</body>
+</html>
