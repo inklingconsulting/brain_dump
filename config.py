@@ -2,7 +2,8 @@
 import os
 
 # --- where notes & audio live (kept outside the code repo on purpose) ---------
-NOTES_ROOT = r"C:\Users\edwar\VoiceNotes"
+# Overridable via env so the same code runs on Windows (local) and Linux (cloud).
+NOTES_ROOT = os.environ.get("NOTES_ROOT", r"C:\Users\edwar\VoiceNotes")
 NOTES_DIR = os.path.join(NOTES_ROOT, "notes")
 AUDIO_DIR = os.path.join(NOTES_ROOT, "audio")
 
@@ -10,7 +11,8 @@ AUDIO_DIR = os.path.join(NOTES_ROOT, "audio")
 TELEGRAM_BOT_TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN")
 
 # --- transcription / AI -------------------------------------------------------
-WHISPER_MODEL = "base.en"
+# tiny.en is lighter/faster; base.en is more accurate. Overridable via env.
+WHISPER_MODEL = os.environ.get("WHISPER_MODEL", "base.en")
 CLAUDE_MODEL = "claude-haiku-4-5-20251001"
 
 CATEGORIES = [

@@ -1,0 +1,19 @@
+[Unit]
+Description=Brain Dump / note_bot (Telegram voice notes)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=botrunner
+WorkingDirectory=/opt/bots/note_bot
+# braindump.py reads settings from the process environment (no dotenv), so the
+# env file is injected here rather than loaded by the app.
+EnvironmentFile=/opt/bots/note_bot/.env
+ExecStart=/opt/bots/note_bot/.venv/bin/python braindump.py
+Restart=always
+RestartSec=15
+# No MemoryMax: Whisper transcription is bursty; the swap file absorbs the peaks.
+
+[Install]
+WantedBy=multi-user.target
